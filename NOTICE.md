@@ -17,6 +17,8 @@ Some skills adapt public material from the projects below. Each adapted skill ca
 | `launch-brief` | planning questions and creative laws adapted from `/brag` | https://github.com/latent-spaces/brag | MIT, Shunit Haviv Hakimi (notice in `SKILL.md`). The music bundled with `/brag` is CC BY 4.0 (Sascha Ende, ende.app); credit it if you use it |
 | `code-explainer-video` | frame checklist adapted from `grammar/FRAME.md` of Animate | https://github.com/cth9191/animate | MIT, Copyright (c) 2026 cth9191 |
 | `instagram-content-copilot` | condensed from `instagram-agent-skill` | https://github.com/Jakeschincariol/instagram-agent-skill | MIT, Copyright (c) 2026 Jake Schincariol (full text in `THIRD-PARTY-LICENSE-MIT.txt`) |
+| `explainer-film` | guides the use of the Lemo-Opuscar plugin (referenced; the plugin and its style demos are not copied) | https://github.com/lemomo-ai/lemo-opuscar | MIT (plugin); style demos CC BY 4.0, credit "Lemo-Opuscar by Lemomo (LemoLab)" |
+| `hook-brain`, `shorts-studio-guide`, `manga-to-anime`, `avatar-script` | method and steps written from the tools' public pages (Higgsfield help and launch articles, HeyGen help pages), linked and not copied | https://higgsfield.ai , https://www.heygen.com | no third-party text copied |
 | `short-drama-5-steps`, `first-client-funnel`, `faceless-channel-planner` | method and ideas only; no third-party text copied | Higgsfield blog posts (no license stated), linked and not copied | n/a |
 
 Product names (Higgsfield, Seedance, Kling, Wan, Cartesia, ElevenLabs, HyperFrames, Blender, Instagram, YouTube) belong to their owners.

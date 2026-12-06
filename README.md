@@ -1,9 +1,9 @@
 # סקילים לקורס "וידאו עם AI" · AI Video Course Skills
 
 **סקיל = הוראות קבועות ל־Claude.** זו תיקייה אחת עם קובץ `SKILL.md` שאומר ל־Claude איך לבצע משימה מסוימת צעד אחרי צעד, כל פעם באותה הדרך.
-כאן יש 15 סקילים, אחד לכל מתנה שמקבלים בתגובה לריל של גבריאל. כל סקיל מדבר איתכם בעברית.
+כאן יש 20 סקילים, אחד לכל מתנה שמקבלים בתגובה לריל של גבריאל. כל סקיל מדבר איתכם בעברית.
 
-*A collection of 15 Claude skills (Hebrew-first) for AI video work: long videos, prompt remixing, Blender-to-Seedance, motion briefs, Hebrew voice tests, shot budgeting, code-built reels, model A/B tests, AI influencers, launch videos, short drama, finding first clients, faceless channels, code-built explainers and an Instagram content copilot.*
+*A collection of 20 Claude skills (Hebrew-first) for AI video work: long videos, prompt remixing, Blender-to-Seedance, motion briefs, Hebrew voice tests, shot budgeting, code-built reels, model A/B tests, AI influencers, launch videos, short drama, finding first clients, faceless channels, code-built explainers and an Instagram content copilot, hook testing, explainer films with Lemo-Opuscar, Higgsfield Shorts Studio, Mangaka to anime and HeyGen avatar scripts.*
 
 ## הסקילים
 
@@ -24,6 +24,11 @@
 | ערוץ | [`faceless-channel-planner`](skills/faceless-channel-planner) | בונה קובץ ערוץ אחד (`CHANNEL.md`) לערוץ יוטיוב בלי פנים |
 | אטלס | [`code-explainer-video`](skills/code-explainer-video) | סרטון הסבר שנבנה מקוד, בסגנון שתדביקו לו |
 | סוכן | [`instagram-content-copilot`](skills/instagram-content-copilot) | תוכנית שבועית לאינסטגרם, פענוח רילסים ותסריטים בקול שלכם. מכין בלבד, לא מפרסם |
+| מוח | [`hook-brain`](skills/hook-brain) | בודק שלושה הוקים לאותו ריל ב־Virality Predictor של Higgsfield, בונה טבלת ציונים וגרף ובוחר הוק |
+| הסבר | [`explainer-film`](skills/explainer-film) | מלווה סרטון הסבר ויראלי עם Lemo-Opuscar: בחירת סגנון, בקשה, תיקון לפי שנייה וסגנון משלכם |
+| שורטס | [`shorts-studio-guide`](skills/shorts-studio-guide) | ריל עם הדמות והקול שלכם ב־Higgsfield Shorts Studio דרך Claude, עם המחיר לפני כל שלב בתשלום |
+| מנגה | [`manga-to-anime`](skills/manga-to-anime) | מנגה ב־Higgsfield Mangaka, ואחר כך קטעי אנימה קצרים מהעמודים שבחרתם |
+| פרזנטור | [`avatar-script`](skills/avatar-script) | תסריט קצר לאווטאר AI ב־HeyGen בקול שלכם, ורשימת בדיקה לצילום |
 
 ## איך מתקינים
 
